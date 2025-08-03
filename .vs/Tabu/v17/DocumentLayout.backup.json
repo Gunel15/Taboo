@@ -1,0 +1,352 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Tabu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\services\\implements\\languageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\services\\implements\\languageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\exceptions\\language\\languagenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\exceptions\\language\\languagenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\controllers\\languagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\controllers\\languagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\profiles\\languageprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\profiles\\languageprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\validators\\languages\\languageupdatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\validators\\languages\\languageupdatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\validators\\languages\\languagecreatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\validators\\languages\\languagecreatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\services\\abstracts\\ilanguageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\services\\abstracts\\ilanguageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\dtos\\languages\\languageupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\dtos\\languages\\languageupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\exceptions\\language\\languageexistexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\exceptions\\language\\languageexistexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\exceptions\\ibaseexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\exceptions\\ibaseexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\dtos\\languages\\languagegetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\dtos\\languages\\languagegetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\tabu.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\tabu.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\dtos\\languages\\languagecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\dtos\\languages\\languagecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\dataaccesslayer\\tabudbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\dataaccesslayer\\tabudbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\entities\\language.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\entities\\language.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|c:\\users\\user\\source\\repos\\tabu\\tabu\\migrations\\20250723141004_createdlanguagestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53075D9-ED51-49C7-BF80-F9BD26382E97}|Tabu\\Tabu.csproj|solutionrelative:tabu\\migrations\\20250723141004_createdlanguagestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LanguageNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Exceptions\\Language\\LanguageNotFoundException.cs",
+              "RelativeDocumentMoniker": "Tabu\\Exceptions\\Language\\LanguageNotFoundException.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Exceptions\\Language\\LanguageNotFoundException.cs",
+              "RelativeToolTip": "Tabu\\Exceptions\\Language\\LanguageNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T13:44:16.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LanguageUpdateDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Validators\\Languages\\LanguageUpdateDtoValidator.cs",
+              "RelativeDocumentMoniker": "Tabu\\Validators\\Languages\\LanguageUpdateDtoValidator.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Validators\\Languages\\LanguageUpdateDtoValidator.cs",
+              "RelativeToolTip": "Tabu\\Validators\\Languages\\LanguageUpdateDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T13:20:13.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LanguageUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\DTOs\\Languages\\LanguageUpdateDto.cs",
+              "RelativeDocumentMoniker": "Tabu\\DTOs\\Languages\\LanguageUpdateDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\DTOs\\Languages\\LanguageUpdateDto.cs",
+              "RelativeToolTip": "Tabu\\DTOs\\Languages\\LanguageUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T13:15:27.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LanguagesController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Controllers\\LanguagesController.cs",
+              "RelativeDocumentMoniker": "Tabu\\Controllers\\LanguagesController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Controllers\\LanguagesController.cs",
+              "RelativeToolTip": "Tabu\\Controllers\\LanguagesController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAADkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:16:55.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LanguageService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Services\\Implements\\LanguageService.cs",
+              "RelativeDocumentMoniker": "Tabu\\Services\\Implements\\LanguageService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Services\\Implements\\LanguageService.cs",
+              "RelativeToolTip": "Tabu\\Services\\Implements\\LanguageService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T13:01:33.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LanguageCreateDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Validators\\Languages\\LanguageCreateDtoValidator.cs",
+              "RelativeDocumentMoniker": "Tabu\\Validators\\Languages\\LanguageCreateDtoValidator.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Validators\\Languages\\LanguageCreateDtoValidator.cs",
+              "RelativeToolTip": "Tabu\\Validators\\Languages\\LanguageCreateDtoValidator.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T17:30:10.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LanguageProfile.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Profiles\\LanguageProfile.cs",
+              "RelativeDocumentMoniker": "Tabu\\Profiles\\LanguageProfile.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Profiles\\LanguageProfile.cs",
+              "RelativeToolTip": "Tabu\\Profiles\\LanguageProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T13:42:49.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LanguageExistException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Exceptions\\Language\\LanguageExistException.cs",
+              "RelativeDocumentMoniker": "Tabu\\Exceptions\\Language\\LanguageExistException.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Exceptions\\Language\\LanguageExistException.cs",
+              "RelativeToolTip": "Tabu\\Exceptions\\Language\\LanguageExistException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T12:48:32.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBaseException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Exceptions\\IBaseException.cs",
+              "RelativeDocumentMoniker": "Tabu\\Exceptions\\IBaseException.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Exceptions\\IBaseException.cs",
+              "RelativeToolTip": "Tabu\\Exceptions\\IBaseException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T12:42:57.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILanguageService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Services\\Abstracts\\ILanguageService.cs",
+              "RelativeDocumentMoniker": "Tabu\\Services\\Abstracts\\ILanguageService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Services\\Abstracts\\ILanguageService.cs",
+              "RelativeToolTip": "Tabu\\Services\\Abstracts\\ILanguageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T12:56:44.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "Tabu\\Controllers\\GamesController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "Tabu\\Controllers\\GamesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T12:47:34.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Tabu.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Tabu.csproj",
+              "RelativeDocumentMoniker": "Tabu\\Tabu.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Tabu.csproj",
+              "RelativeToolTip": "Tabu\\Tabu.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-24T13:03:01.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Tabu\\ServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\ServiceRegistration.cs",
+              "RelativeToolTip": "Tabu\\ServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T14:50:18.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LanguageGetDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\DTOs\\Languages\\LanguageGetDto.cs",
+              "RelativeDocumentMoniker": "Tabu\\DTOs\\Languages\\LanguageGetDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\DTOs\\Languages\\LanguageGetDto.cs",
+              "RelativeToolTip": "Tabu\\DTOs\\Languages\\LanguageGetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T12:57:24.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Program.cs",
+              "RelativeDocumentMoniker": "Tabu\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Program.cs",
+              "RelativeToolTip": "Tabu\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:37:49.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LanguageCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\DTOs\\Languages\\LanguageCreateDTO.cs",
+              "RelativeDocumentMoniker": "Tabu\\DTOs\\Languages\\LanguageCreateDTO.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\DTOs\\Languages\\LanguageCreateDTO.cs",
+              "RelativeToolTip": "Tabu\\DTOs\\Languages\\LanguageCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T17:27:37.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250723141004_CreatedLanguagesTable.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Migrations\\20250723141004_CreatedLanguagesTable.cs",
+              "RelativeDocumentMoniker": "Tabu\\Migrations\\20250723141004_CreatedLanguagesTable.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Migrations\\20250723141004_CreatedLanguagesTable.cs",
+              "RelativeToolTip": "Tabu\\Migrations\\20250723141004_CreatedLanguagesTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T14:10:04.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Language.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Entities\\Language.cs",
+              "RelativeDocumentMoniker": "Tabu\\Entities\\Language.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\Entities\\Language.cs",
+              "RelativeToolTip": "Tabu\\Entities\\Language.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:52:30.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\appsettings.json",
+              "RelativeDocumentMoniker": "Tabu\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\appsettings.json",
+              "RelativeToolTip": "Tabu\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-23T13:43:16.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TabuDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\DataAccessLayer\\TabuDbContext.cs",
+              "RelativeDocumentMoniker": "Tabu\\DataAccessLayer\\TabuDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Tabu\\Tabu\\DataAccessLayer\\TabuDbContext.cs",
+              "RelativeToolTip": "Tabu\\DataAccessLayer\\TabuDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T12:53:41.889Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
