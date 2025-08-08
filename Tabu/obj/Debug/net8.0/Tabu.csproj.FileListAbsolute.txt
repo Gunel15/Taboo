@@ -149,3 +149,4 @@ C:\Users\user\source\repos\Tabu\Tabu\bin\Debug\net8.0\FluentValidation.AspNetCor
 C:\Users\user\source\repos\Tabu\Tabu\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
 C:\Users\user\source\repos\Tabu\Tabu\bin\Debug\net8.0\AutoMapper.dll
 C:\Users\user\source\repos\Tabu\Tabu\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\user\source\repos\Tabu\Tabu\obj\Debug\net8.0\Tabu.sourcelink.json
